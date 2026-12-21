@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  /* Colours */
+  --color-ink: #0E0F0C;            /* page background */
+  --color-surface: #151613;        /* cards, panels */
+  --color-border: #2A2B26;         /* card borders */
+  --color-border-strong: #44453E;  /* buttons, fields */
+  --color-ring: #2F3029;           /* radar rings */
+  --color-text: #EDEBE4;           /* primary text */
+  --color-text-muted: #B4B3A8;     /* body copy */
+  --color-text-dim: #A3A399;       /* labels */
+  --color-text-chip: #C9C8BE;      /* chip text */
+  --color-signal: #D4FF3A;         /* the single accent */
+  --color-on-signal: #0E0F0C;      /* text on the accent */
+
+  /* Fonts */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Shape and layout */
+  --radius-card: 20px;
+  --radius-field: 12px;
+  --radius-pill: 999px;
+  --max-width: 1200px;
+  --gutter: 32px;
+  --gap: 16px;
+  --tap: 44px;
+}
+
+@theme inline {
+  --color-ink: var(--color-ink);
+  --color-surface: var(--color-surface);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+  --color-ring: var(--color-ring);
+  --color-text: var(--color-text);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-dim: var(--color-text-dim);
+  --color-text-chip: var(--color-text-chip);
+  --color-signal: var(--color-signal);
+  --color-on-signal: var(--color-on-signal);
+
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+
+  --radius-card: var(--radius-card);
+  --radius-field: var(--radius-field);
+  --radius-pill: var(--radius-pill);
+}
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-ink);
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.custom-card {
+  gap: 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  padding: 1.5rem;
+  transition: border-color 200ms ease;
+}
+
+/* .custom-card:hover {
+  border-color: var(--color-signal);
+} */
