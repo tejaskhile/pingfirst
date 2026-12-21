@@ -1,0 +1,40 @@
+import type { OutreachLead } from "@/types/outreach";
+
+export const seedOutreach: OutreachLead[] = [
+  {
+    id: "lead-1",
+    founderId: "founder-1",
+    founderName: "Alex Morgan",
+    role: "Co-founder & CEO",
+    startupId: "1",
+    startupName: "Fernwick",
+    location: "Pune",
+    stage: "not-contacted",
+    notes: "",
+    updatedAt: "2026-12-18T10:00:00.000Z",
+  },
+  {
+    id: "lead-2",
+    founderId: "founder-2",
+    founderName: "Jordan Lee",
+    role: "Co-founder & CTO",
+    startupId: "2",
+    startupName: "Sample Startup Beta",
+    location: "Bengaluru",
+    stage: "contacted",
+    notes: "Demo record: initial introduction sent.",
+    updatedAt: "2026-12-18T10:00:00.000Z",
+  },
+  {
+    id: "lead-3",
+    founderId: "founder-3",
+    founderName: "Taylor Smith",
+    role: "Founder",
+    startupId: "3",
+    startupName: "Sample Startup Gamma",
+    location: "Mumbai",
+    stage: "replied",
+    notes: "Demo record: founder replied.",
+    updatedAt: "2026-12-18T10:00:00.000Z",
+  },
+];
